@@ -1,0 +1,14 @@
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/bin/Debug/net8.0/meu_jogo_rpg
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/bin/Debug/net8.0/meu_jogo_rpg.deps.json
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/bin/Debug/net8.0/meu_jogo_rpg.runtimeconfig.json
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/bin/Debug/net8.0/meu_jogo_rpg.dll
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/bin/Debug/net8.0/meu_jogo_rpg.pdb
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/obj/Debug/net8.0/meu_jogo_rpg.GeneratedMSBuildEditorConfig.editorconfig
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/obj/Debug/net8.0/meu_jogo_rpg.AssemblyInfoInputs.cache
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/obj/Debug/net8.0/meu_jogo_rpg.AssemblyInfo.cs
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/obj/Debug/net8.0/meu_jogo_rpg.csproj.CoreCompileInputs.cache
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/obj/Debug/net8.0/meu_jogo_rpg.dll
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/obj/Debug/net8.0/refint/meu_jogo_rpg.dll
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/obj/Debug/net8.0/meu_jogo_rpg.pdb
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/obj/Debug/net8.0/meu_jogo_rpg.genruntimeconfig.cache
+/Users/eduardogoncalves/Documents/novoprojeto_jogo/meu_jogo_rpg/obj/Debug/net8.0/ref/meu_jogo_rpg.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "meu_jogo_rpg/1.0.0": {
+        "runtime": {
+          "meu_jogo_rpg.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "meu_jogo_rpg/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
